@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/favicon.png">
-<meta name="description" content="Hand-cut 3D layered football cards, sealed in a 130pt one touch. Shop finished cards or request a custom.">
+<meta name="description" content="Hand-cut 3D layered football cards, sealed in a 130pt one touch.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -231,7 +231,7 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <a href="#layers">The layers</a>
 <a href="#pricing">Pricing</a>
 <a href="#gallery">Gallery</a>
-<a href="#custom">Custom</a>
+<a href="#custom" data-custom hidden>Custom</a>
 </nav>
 </div>
 </header>
@@ -247,11 +247,11 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <div class="wrap">
 <div>
 <p class="eyebrow">Hand-cut · layered · sealed</p>
-<h1><span>Your card,</span><span class="gold">layered</span><span>deep.</span></h1>
+<h1><span>Football cards</span><span class="gold">that pop.</span></h1>
 <p class="lede">Cut into layers on the Cameo and stacked with spacers, so the player jumps right off the card.</p>
 <div class="ctas">
 <a class="btn primary" data-store="ebay" href="#buy">Shop finished cards</a>
-<a class="btn ghost" href="#custom">Request a custom</a>
+<a class="btn ghost" href="#custom" data-custom hidden>Request a custom</a>
 </div>
 <div class="specline"><span>Base: Topps flagship</span><span>Edges: black marker</span><span>Holder: 130pt one touch</span></div>
 </div>
@@ -282,9 +282,9 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <p class="eyebrow">How the depth works</p>
 <h2>The layers, bottom to top</h2>
 <ol class="legend">
-<li><div><b>Uncut back card</b><span>A whole copy of the card at the bottom, so the full design still shows underneath.</span></div></li>
-<li><div><b>Three spacers</b><span>Frames cut to this card's own window, one under each layer, to open up the depth.</span></div></li>
-<li><div><b>Three cutout layers</b><span>Three more copies of the same card, cut on the Cameo, each sitting higher than the last.</span></div></li>
+<li><div><b>Uncut back card</b><span>A whole card at the bottom, so the full design still shows underneath.</span></div></li>
+<li><div><b>Spacers</b><span>Frames cut to this card's own window, between the layers, to open up the depth.</span></div></li>
+<li><div><b>Cutout layers</b><span>Copies of the same card, cut on the Cameo, each sitting higher than the last.</span></div></li>
 <li><div><b>Raised pop-outs</b><span>Pieces like the helmet, ball and hands lifted on top so they stand off the card.</span></div></li>
 </ol>
 </div>
@@ -293,7 +293,7 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <section class="finishes" id="finishes">
 <div class="wrap">
 <p class="eyebrow">Finishes</p>
-<h2>Pick your details</h2>
+<h2>The details</h2>
 <div class="opts">
 <div class="opt"><div class="sw edge"></div><div><h3>Black marker edges<span class="pill">Every card</span></h3><p>Every cut edge is blacked out with marker so the white card stock never shows.</p></div></div>
 <div class="opt"><div class="sw silver"></div><div><h3>Silver inner border<span class="pill">Standard</span></h3><p>A clean silver line inside the border that matches any team.</p></div></div>
@@ -306,7 +306,7 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <div class="wrap">
 <p class="eyebrow">Pricing</p>
 <h2>Every card, one price list</h2>
-<ul class="tiers" id="tiers"><li><span class="t">Base</span><span class="p">$25</span><span class="d">A flagship base card, four layers deep</span></li><li><span class="t">Holo</span><span class="p">$30</span><span class="d">Built from a holo parallel</span></li><li><span class="t">Custom base</span><span class="p">$35</span><span class="d">Your player, from a base card</span></li><li><span class="t">Custom holo</span><span class="p">$40</span><span class="d">Your player, from a holo parallel</span></li><li><span class="t">Relic</span><span class="p">$45</span><span class="d">Built around a relic card</span></li></ul>
+<ul class="tiers" id="tiers"><li><span class="t">Base</span><span class="p">$25</span><span class="d">Built from a flagship base card</span></li><li><span class="t">Holo</span><span class="p">$30</span><span class="d">Built from a holo parallel</span></li><li><span class="t">Relic</span><span class="p">$45</span><span class="d">Built around a relic card</span></li></ul>
 <p class="pricenote" id="priceNote">Each card ships sealed in a 130pt one touch.</p>
 </div>
 </section>
@@ -328,14 +328,14 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <p class="eyebrow">How it's made</p>
 <h2>Four steps, one card</h2>
 <ol class="steps">
-<li><div class="n">STEP 1</div><h3>Pull</h3><p>Four copies of the same card: three to cut, one kept whole for the back.</p></li>
-<li><div class="n">STEP 2</div><h3>Cut</h3><p>One player per Cameo sheet: three cutout layers, plus three spacers cut to that card's own window.</p></li>
+<li><div class="n">STEP 1</div><h3>Pull</h3><p>Matching copies of the same card: most get cut, one stays whole for the back.</p></li>
+<li><div class="n">STEP 2</div><h3>Cut</h3><p>One player per Cameo sheet: the cutout layers, plus spacers cut to that card's own window.</p></li>
 <li><div class="n">STEP 3</div><h3>Ink &amp; stack</h3><p>Black marker on every cut edge, then layer and spacer over the uncut back, with the pop-outs raised on top.</p></li>
 <li><div class="n">STEP 4</div><h3>Seal</h3><p>Into a 130pt one touch so every layer stays put.</p></li>
 </ol>
 </div>
 </section>
-<section class="custom" id="custom">
+<section class="custom" id="custom" data-custom hidden>
 <div class="wrap">
 <div>
 <p class="eyebrow">Custom orders</p>
@@ -400,7 +400,7 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <div><p class="eyebrow">Where to buy</p><h2>Finished cards</h2></div>
 <div class="stores">
 <div class="store"><h3>eBay</h3><p>Ready-made cards, listed as they come off the mat.</p><a class="btn primary" data-store-link="ebay" href="https://www.ebay.com/usr/bwilliamp" target="_blank" rel="noopener">Shop on eBay</a></div>
-<div class="store"><h3>Etsy</h3><p>Customs and made-to-order cards.</p><a class="btn ghost" data-store-link="etsy" href="https://keelandcompass.etsy.com" target="_blank" rel="noopener">Shop on Etsy</a></div>
+<div class="store"><h3>Etsy</h3><p>Finished cards, listed as they come off the mat.</p><a class="btn ghost" data-store-link="etsy" href="https://keelandcompass.etsy.com" target="_blank" rel="noopener">Shop on Etsy</a></div>
 </div>
 <p class="note" style="color:var(--muted)" id="codeReminder" hidden>Your dealer code <b id="codeReminderCode"></b> works on both.</p>
 </div>
@@ -409,7 +409,7 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <footer>
 <div class="wrap">
 <img class="foot-logo logo-l" src="img/logo-light.webp" alt="1ofsome" width="480" height="254" loading="lazy"><img class="foot-logo logo-d" src="img/logo-dark.webp" alt="1ofsome" width="480" height="254" loading="lazy">
-<p><span data-shop-name-plain>1ofsome</span> makes hand-cut custom art from officially licensed trading cards. Each piece is an altered card and is sold as art, not as an original graded card.</p>
+<p><span data-shop-name-plain>1ofsome</span> makes hand-cut art from officially licensed trading cards. Each piece is an altered card and is sold as art, not as an original graded card.</p>
 <p>Not affiliated with or endorsed by the NFL, the NFLPA, Topps or any team. Player names and card designs belong to their owners.</p>
 </div>
 </footer>
@@ -442,7 +442,8 @@ var other = document.createElement("option"); other.textContent = "Not sure yet"
 renderPrices(0);
 document.querySelectorAll("[data-shop-name-plain]").forEach(function (el) { el.textContent = C.shopName || "This shop"; });
 if (!C.preview) { var r = $("ribbon"); if (r) r.hidden = true; $("previewNote").hidden = true; }
-if (C.customFormEnabled === false) { $("customForm").hidden = true; $("customOff").hidden = false; }
+// Custom orders: the nav link, hero button and section stay hidden unless customFormEnabled is true
+if (C.customFormEnabled === true) { document.querySelectorAll("[data-custom]").forEach(function (el) { el.hidden = false; }); }
 // Store links
 document.querySelectorAll("[data-store-link]").forEach(function (a) {
 var url = C[a.getAttribute("data-store-link") + "Url"];

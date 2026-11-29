@@ -14,10 +14,11 @@ window.SHOP_CONFIG = {
 
   // Prices in dollars. Change freely; the page reads them from here.
   prices: [
-    { name: "Base", price: 25, note: "A flagship base card, four layers deep" },
+    { name: "Base", price: 25, note: "Built from a flagship base card" },
     { name: "Holo", price: 30, note: "Built from a holo parallel" },
-    { name: "Custom base", price: 35, note: "Your player, from a base card" },
-    { name: "Custom holo", price: 40, note: "Your player, from a holo parallel" },
+    // Custom tiers, off for now. Put them back here when customs return:
+    // { name: "Custom base", price: 35, note: "Your player, from a base card" },
+    // { name: "Custom holo", price: 40, note: "Your player, from a holo parallel" },
     { name: "Relic", price: 45, note: "Built around a relic card" }
   ],
 
@@ -27,7 +28,8 @@ window.SHOP_CONFIG = {
   // true = the custom-order form says nothing was sent (preview mode).
   preview: false,
 
-  // false = hide the custom-order form until it has somewhere to send requests.
+  // false = hide everything about custom orders (nav link, hero button, section).
+  // true = show them again, with the request form.
   customFormEnabled: false,
 
   // Buyer discount shown to anyone who arrives from a dealer's QR code.
