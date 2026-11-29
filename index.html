@@ -5,9 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>1ofsome Cards</title>
+<meta name="theme-color" content="#0e0e10">
+<meta property="og:title" content="1ofsome · 3D layered football cards">
+<meta property="og:description" content="Hand-cut 3D layered football cards, sealed in a 130pt one touch.">
+<meta property="og:image" content="https://1ofsome.vercel.app/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/favicon.png">
-<meta name="description" content="Hand-cut 3D layered football cards, sealed in a one touch. Shop finished cards or request a custom.">
+<meta name="description" content="Hand-cut 3D layered football cards, sealed in a 130pt one touch. Shop finished cards or request a custom.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -15,20 +21,21 @@
 <body>
 <style>
 /* Layout: one narrow column built for phones (QR scans), widening to a two-column hero and grid on desktop.
-Look: graphite card-shop counter, cutting-mat green, silver-foil display type. */
+Look: black-and-gold varsity band from the 1/SOME logo, warm paper below. */
 :root {
---bg: #eceff1;
+--bg: #f4f2ed;
 --surface: #ffffff;
---ink: #14171b;
---muted: #5a636b;
---line: #cfd5da;
---mat: #1e5b48;
+--ink: #111113;
+--muted: #5c5d63;
+--line: #d9d5cc;
+--mat: #8a6618;
 --mat-ink: #ffffff;
---mat-grid: rgba(30, 91, 72, .09);
+--mat-grid: rgba(17, 17, 19, .06);
 --foil-a: #8a939b;
 --foil-b: #f4f6f8;
---gold: #b8892b;
---shadow: 0 18px 40px -18px rgba(20, 23, 27, .45);
+--gold: #c9a13b;
+--gold-b: #f0d58a;
+--shadow: 0 18px 40px -18px rgba(17, 17, 19, .5);
 --display: "Big Shoulders Display", "Oswald", "Arial Narrow", Impact, sans-serif;
 --body: "Barlow", "Helvetica Neue", Arial, sans-serif;
 --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
@@ -36,21 +43,27 @@ Look: graphite card-shop counter, cutting-mat green, silver-foil display type. *
 --err: #ff9b8f;
 --logo-l: block;
 --logo-d: none;
+--night: #0e0e10;
+--night-ink: #f1efe9;
+--night-muted: #a7a7ae;
+--night-line: #2a2a2e;
 }
 @media (prefers-color-scheme: dark) {
 :root:not([data-theme="light"]) {
---bg: #111417; --surface: #1a1f23; --ink: #e8ebee; --muted: #9aa4ad; --line: #2c343a;
---mat: #3f9c7c; --mat-ink: #08130f; --mat-grid: rgba(63, 156, 124, .10);
---foil-a: #9aa3ab; --foil-b: #ffffff; --gold: #d6a84a;
+--bg: #0e0e10; --surface: #18181b; --ink: #f1efe9; --muted: #a7a7ae; --line: #2a2a2e;
+--mat: #d4ae52; --mat-ink: #111113; --mat-grid: rgba(212, 174, 82, .07);
+--foil-a: #9aa3ab; --foil-b: #ffffff; --gold: #d4ae52;
 --shadow: 0 18px 40px -18px rgba(0, 0, 0, .8); --err: #b3261e; --logo-l: none; --logo-d: block;
+--night: #070708; --night-line: #222226;
 color-scheme: dark;
 }
 }
 :root[data-theme="dark"] {
---bg: #111417; --surface: #1a1f23; --ink: #e8ebee; --muted: #9aa4ad; --line: #2c343a;
---mat: #3f9c7c; --mat-ink: #08130f; --mat-grid: rgba(63, 156, 124, .10);
---foil-a: #9aa3ab; --foil-b: #ffffff; --gold: #d6a84a;
+--bg: #0e0e10; --surface: #18181b; --ink: #f1efe9; --muted: #a7a7ae; --line: #2a2a2e;
+--mat: #d4ae52; --mat-ink: #111113; --mat-grid: rgba(212, 174, 82, .07);
+--foil-a: #9aa3ab; --foil-b: #ffffff; --gold: #d4ae52;
 --shadow: 0 18px 40px -18px rgba(0, 0, 0, .8); --err: #b3261e; --logo-l: none; --logo-d: block;
+--night: #070708; --night-line: #222226;
 color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -71,15 +84,24 @@ section { padding-block: 56px; }
 .ribbon .wrap { padding-block: 8px; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
 .ribbon a { color: inherit; opacity: .85; }
 .ribbon b { font-weight: 500; }
+/* Header + hero: black band, like the logo */
+header.site, .hero { background-color: var(--night); color: var(--night-ink); }
+header.site { border-bottom: 1px solid var(--night-line); }
+header.site .brand small { color: var(--night-muted); border-left-color: var(--night-line); }
+header.site nav.top a { color: var(--night-muted); }
+header.site nav.top a:hover { color: var(--night-ink); }
+.hero .eyebrow { color: var(--gold); }
+.hero p.lede, .hero .specline { color: var(--night-muted); }
+.hero .btn.primary { background: var(--gold); border-color: var(--gold); color: #17120a; }
+.hero .btn.ghost { color: var(--night-ink); border-color: var(--night-ink); }
+.gold { background: linear-gradient(100deg, #a77c22 0%, var(--gold-b, #f0d58a) 28%, #b88a2c 52%, #f3dc98 74%, #a77c22 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 /* Header */
 header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 16px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.brand img { height: 46px; width: auto; display: var(--logo-l); }
-.brand img.logo-d { display: var(--logo-d); }
+.brand img { height: 46px; width: auto; display: block; }
 .brand small { font-family: var(--mono); font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); line-height: 1.4; border-left: 1px solid var(--line); padding-left: 12px; }
 .foot-logo { height: 34px; width: auto; display: var(--logo-l); margin-bottom: 12px; }
 .foot-logo.logo-d { display: var(--logo-d); }
-.logo-d { filter: invert(1) hue-rotate(180deg); }
 nav.top { display: flex; gap: 18px; font-weight: 600; font-size: .95rem; }
 nav.top a { text-decoration: none; color: var(--muted); }
 nav.top a:hover { color: var(--ink); }
@@ -91,7 +113,7 @@ nav.top a:hover { color: var(--ink); }
 .code { font-family: var(--mono); font-weight: 500; font-size: 1.05rem; letter-spacing: .06em; background: rgba(255,255,255,.16); border: 1px dashed currentColor; padding: 6px 12px; border-radius: 6px; user-select: all; }
 .dealer button { font: inherit; font-weight: 600; font-size: .9rem; background: var(--mat-ink); color: var(--mat); border: 0; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
 /* Hero */
-.hero { background-image: linear-gradient(var(--mat-grid) 1px, transparent 1px), linear-gradient(90deg, var(--mat-grid) 1px, transparent 1px); background-size: 28px 28px; }
+.hero { background-image: linear-gradient(rgba(212,174,82,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(212,174,82,.06) 1px, transparent 1px); background-size: 28px 28px; }
 .hero .wrap { display: grid; gap: 36px; padding-block: 32px 64px; align-items: center; }
 @media (min-width: 820px) { .hero .wrap { grid-template-columns: 1.05fr .95fr; padding-block: 56px 80px; } }
 .hero h1 { font-size: clamp(3rem, 12vw, 5.6rem); font-weight: 900; text-transform: uppercase; line-height: .9; }
@@ -103,30 +125,24 @@ nav.top a:hover { color: var(--ink); }
 .btn.ghost { background: transparent; color: var(--ink); }
 .btn[aria-disabled="true"] { opacity: .5; cursor: default; }
 .specline { margin-top: 22px; font-family: var(--mono); font-size: .78rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 16px; }
-.stage { perspective: 1100px; display: grid; place-items: center; }
-.slab {
-width: min(78vw, 340px); aspect-ratio: 3 / 4; max-width: 100%;
-border-radius: 14px; padding: 12px; position: relative;
-background: linear-gradient(140deg, rgba(255,255,255,.55), rgba(255,255,255,.12) 45%, rgba(255,255,255,.4));
-border: 1px solid var(--line); box-shadow: var(--shadow);
-transform: rotateX(var(--rx, 6deg)) rotateY(var(--ry, -10deg)); transition: transform .25s ease-out;
-transform-style: preserve-3d;
-}
-.slab img { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; display: block; }
-.slab::after { content: ""; position: absolute; inset: 12px; border-radius: 8px; pointer-events: none;
-background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.28) 45%, transparent 60%); mix-blend-mode: screen; }
-.slab .tag { position: absolute; left: -8px; bottom: 22px; background: var(--gold); color: #1b1407; font-family: var(--mono); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; border-radius: 4px; transform: translateZ(30px); }
+.stage { perspective: 1100px; display: grid; place-items: center; padding: 10px 0 20px; }
+.fan { position: relative; width: min(74vw, 330px); aspect-ratio: 3 / 4; transform: rotateX(var(--rx, 4deg)) rotateY(var(--ry, -8deg)); transition: transform .25s ease-out; transform-style: preserve-3d; }
+.fan figure { position: absolute; inset: 0; margin: 0; border-radius: 12px; overflow: hidden; box-shadow: 0 24px 50px -20px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.12); }
+.fan figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fan .back { transform: translate(-16%, -3%) rotate(-9deg) scale(.92); filter: brightness(.7); }
+.fan .front { transform: translate(8%, 4%) rotate(4deg); }
+.fan .front::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.18) 45%, transparent 60%); mix-blend-mode: screen; }
+.fan .tag { position: absolute; right: -6%; bottom: 7%; background: var(--gold); color: #17120a; font-family: var(--mono); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; border-radius: 4px; transform: translateZ(40px) rotate(4deg); z-index: 2; }
 /* Layers */
 .layers .wrap { display: grid; gap: 32px; align-items: center; }
 @media (min-width: 820px) { .layers .wrap { grid-template-columns: .9fr 1.1fr; } }
-.explode { height: 360px; perspective: 1000px; display: grid; place-items: center; overflow: hidden; }
-.stack { width: 150px; height: 200px; position: relative; transform-style: preserve-3d; transform: rotateX(58deg) rotateZ(-34deg); }
-.ly { position: absolute; inset: 0; border-radius: 6px; transform: translateZ(calc(var(--i) * var(--gap, 34px))); transition: transform .9s cubic-bezier(.2,.7,.2,1); }
-.stack.closed .ly { --gap: 3px; }
-.ly.base { background: url("img/prototype.webp") center / cover; filter: saturate(.6) brightness(.9); box-shadow: 0 0 0 1px var(--line); }
-.ly.border { border: 14px solid transparent; border-image: linear-gradient(135deg, var(--foil-a), var(--foil-b), var(--foil-a)) 1; box-shadow: 0 0 0 1px rgba(0,0,0,.25), inset 0 0 0 1px rgba(0,0,0,.25); }
-.ly.player { inset: 24px 22px 42px; background: url("img/prototype.webp") 58% 40% / 230% auto; clip-path: polygon(30% 0, 70% 0, 82% 28%, 76% 62%, 92% 100%, 10% 100%, 22% 60%, 18% 26%); filter: drop-shadow(0 0 1px #000); }
-.ly.name { inset: auto 10px 14px 34px; height: 26px; background: var(--ink); color: var(--bg); font-family: var(--display); font-weight: 800; font-size: .8rem; letter-spacing: .06em; display: grid; place-items: center; border-radius: 3px; border: 1px solid var(--foil-a); }
+.explode { height: 440px; perspective: 1100px; display: grid; place-items: center; overflow: hidden; }
+.stack { width: 160px; height: 224px; position: relative; transform-style: preserve-3d; transform: rotateX(58deg) rotateZ(-34deg) translateZ(-70px); }
+.ly { position: absolute; inset: 0; transform: translateZ(calc(var(--i) * var(--gap, 24px))); transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+.ly img { width: 100%; height: 100%; display: block; }
+.ly.base img { border-radius: 6px; box-shadow: 0 0 0 1px var(--line); }
+.ly.sp img { opacity: .92; }
+.stack.closed .ly { --gap: 2px; }
 .legend { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 14px; counter-reset: layer; }
 .legend li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; counter-increment: layer; }
 .legend li::before { content: counter(layer); font-family: var(--mono); font-size: .8rem; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; border: 1.5px solid var(--mat); color: var(--mat); }
@@ -203,12 +219,12 @@ legend { font-weight: 500; font-size: .92rem; padding: 0 6px; }
 footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var(--muted); font-size: .85rem; }
 footer p { margin: 0 0 6px; max-width: 70ch; }
 @media (prefers-reduced-motion: reduce) {
-.slab, .ly { transition: none; }
+.fan, .ly { transition: none; }
 }
 </style>
 <header class="site">
 <div class="wrap">
-<a class="brand" href="#top"><img class="logo-l" src="img/logo.webp" alt="1ofsome" width="720" height="381"><img class="logo-d" src="img/logo.webp" alt="1ofsome" width="720" height="381"><small data-tagline>3D layered<br>football cards</small></a>
+<a class="brand" href="#top"><img src="img/logo-dark.webp" alt="1ofsome" width="480" height="254"><small data-tagline>3D layered<br>football cards</small></a>
 <nav class="top" aria-label="Sections">
 <a href="#layers">The layers</a>
 <a href="#pricing">Pricing</a>
@@ -229,18 +245,19 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <div class="wrap">
 <div>
 <p class="eyebrow">Hand-cut · layered · sealed</p>
-<h1><span>Your card,</span><span class="foil">four layers</span><span>deep.</span></h1>
-<p class="lede">We take several copies of the same flagship base card, cut each one by hand, and stack them so the player jumps off the card.</p>
+<h1><span>One card.</span><span class="gold">Four copies</span><span>deep.</span></h1>
+<p class="lede">Three copies of the same card are cut into layers and stacked over a fourth, with spacers between, so the player jumps off the card.</p>
 <div class="ctas">
 <a class="btn primary" data-store="ebay" href="#buy">Shop finished cards</a>
 <a class="btn ghost" href="#custom">Request a custom</a>
 </div>
-<div class="specline"><span>Base: Topps flagship</span><span>Edges: inked black</span><span>Holder: 130pt one touch</span></div>
+<div class="specline"><span>Base: Topps flagship</span><span>Edges: black marker</span><span>Holder: 130pt one touch</span></div>
 </div>
 <div class="stage">
-<div class="slab" id="slab">
-<img src="img/prototype.webp" alt="Prototype 3D layered Trevor Lawrence card, with the player and name plate raised above the border" width="330" height="440">
-<span class="tag">Prototype</span>
+<div class="fan" id="slab">
+<figure class="back"><img src="img/styles.webp" alt="Finished 3D layered Sonny Styles card" width="720" height="960"></figure>
+<figure class="front"><img src="img/mendoza.webp" alt="Finished 3D layered Fernando Mendoza card, with the frame, player and name raised in layers" width="720" height="960"></figure>
+<span class="tag">Off the mat</span>
 </div>
 </div>
 </div>
@@ -249,20 +266,24 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <div class="wrap">
 <div class="explode" aria-hidden="true">
 <div class="stack closed" id="stack">
-<div class="ly base" style="--i:0"></div>
-<div class="ly border" style="--i:1"></div>
-<div class="ly player" style="--i:2"></div>
-<div class="ly name" style="--i:3">PLAYER NAME</div>
+<div class="ly base" style="--i:0"><img src="img/ly-back.webp" alt="" width="300" height="420"></div>
+<div class="ly sp" style="--i:1"><img src="img/ly-spacer.webp" alt="" width="300" height="420"></div>
+<div class="ly" style="--i:2"><img src="img/ly-frame.webp" alt="" width="300" height="420"></div>
+<div class="ly sp" style="--i:3"><img src="img/ly-spacer.webp" alt="" width="300" height="420"></div>
+<div class="ly" style="--i:4"><img src="img/ly-player.webp" alt="" width="300" height="420"></div>
+<div class="ly sp" style="--i:5"><img src="img/ly-spacer.webp" alt="" width="300" height="420"></div>
+<div class="ly" style="--i:6"><img src="img/ly-name.webp" alt="" width="300" height="420"></div>
+<div class="ly" style="--i:7"><img src="img/ly-pops.webp" alt="" width="300" height="420"></div>
 </div>
 </div>
 <div>
 <p class="eyebrow">How the depth works</p>
 <h2>The layers, bottom to top</h2>
 <ol class="legend">
-<li><div><b>Base card</b><span>The untouched card, so the full design still shows underneath.</span></div></li>
-<li><div><b>Border frame</b><span>The border cut free and lifted, with the inside edge in silver or team color.</span></div></li>
-<li><div><b>Player</b><span>The player cut out along the uniform, with small detail cuts for the arms, ball and cleats.</span></div></li>
-<li><div><b>Name plate</b><span>The player's name raised on top, the highest point on the card.</span></div></li>
+<li><div><b>Uncut back card</b><span>A whole copy of the card at the bottom, so the full design still shows underneath.</span></div></li>
+<li><div><b>Three spacers</b><span>Frames cut to this card's own window, one under each layer, to open up the depth.</span></div></li>
+<li><div><b>Three cutout layers</b><span>Three more copies of the same card, cut on the Cameo, each sitting higher than the last.</span></div></li>
+<li><div><b>Raised pop-outs</b><span>Pieces like the helmet, ball and hands lifted on top so they stand off the card.</span></div></li>
 </ol>
 </div>
 </div>
@@ -272,7 +293,7 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <p class="eyebrow">Finishes</p>
 <h2>Pick your details</h2>
 <div class="opts">
-<div class="opt"><div class="sw edge"></div><div><h3>Black inked edges<span class="pill">Every card</span></h3><p>Every cut edge is colored black so the white card stock never shows.</p></div></div>
+<div class="opt"><div class="sw edge"></div><div><h3>Black marker edges<span class="pill">Every card</span></h3><p>Every cut edge is blacked out with marker so the white card stock never shows.</p></div></div>
 <div class="opt"><div class="sw silver"></div><div><h3>Silver inner border<span class="pill">Standard</span></h3><p>A clean silver line inside the border that matches any team.</p></div></div>
 <div class="opt"><div class="sw team"></div><div><h3>Team-color inner border<span class="pill">Upgrade</span></h3><p>The inside of the border painted in your team's colors.</p></div></div>
 <div class="opt"><div class="sw slab1"></div><div><h3>Sealed in a 130pt one touch<span class="pill">Every card</span></h3><p>Thick enough for every layer, magnetic, and ready for a stand.</p></div></div>
@@ -292,10 +313,10 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <p class="eyebrow">Gallery</p>
 <h2>Off the cutting mat</h2>
 <div class="gal">
-<figure><div class="ph"><img src="img/prototype.webp" alt="Trevor Lawrence prototype, front" loading="lazy" width="330" height="440"></div><figcaption><b>Trevor Lawrence</b> · prototype</figcaption></figure>
-<figure><div class="ph empty">Next scan</div><figcaption>Coming soon</figcaption></figure>
-<figure><div class="ph empty">Next scan</div><figcaption>Coming soon</figcaption></figure>
-<figure><div class="ph empty">Parallel back</div><figcaption>Coming soon</figcaption></figure>
+<figure><div class="ph"><img src="img/mendoza.webp" alt="Finished Fernando Mendoza 3D layered card" loading="lazy" width="720" height="960"></div><figcaption><b>Fernando Mendoza</b> · finished</figcaption></figure>
+<figure><div class="ph"><img src="img/styles.webp" alt="Finished Sonny Styles 3D layered card" loading="lazy" width="720" height="960"></div><figcaption><b>Sonny Styles</b> · finished</figcaption></figure>
+<figure><div class="ph"><img src="img/pair.webp" alt="The Styles and Mendoza cards side by side, showing the raised layers" loading="lazy" width="900" height="1200"></div><figcaption><b>Styles + Mendoza</b> · side by side</figcaption></figure>
+<figure><div class="ph"><img src="img/prototype.webp" alt="Trevor Lawrence prototype, the first 3D layered card" loading="lazy" width="330" height="440"></div><figcaption><b>Trevor Lawrence</b> · first prototype</figcaption></figure>
 </div>
 </div>
 </section>
@@ -304,10 +325,10 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <p class="eyebrow">How it's made</p>
 <h2>Four steps, one card</h2>
 <ol class="steps">
-<li><div class="n">STEP 1</div><h3>Pull</h3><p>Several copies of the same base card, so every layer matches exactly.</p></li>
-<li><div class="n">STEP 2</div><h3>Cut</h3><p>Each copy is cut to one layer: border, player, details, name.</p></li>
-<li><div class="n">STEP 3</div><h3>Ink &amp; stack</h3><p>Edges inked black, inner border finished, then the layers are stacked with spacers.</p></li>
-<li><div class="n">STEP 4</div><h3>Seal</h3><p>Dropped into a 130pt one touch so the depth stays put.</p></li>
+<li><div class="n">STEP 1</div><h3>Pull</h3><p>Four copies of the same card: three to cut, one kept whole for the back.</p></li>
+<li><div class="n">STEP 2</div><h3>Cut</h3><p>One player per Cameo sheet: three cutout layers, plus three spacers cut to that card's own window.</p></li>
+<li><div class="n">STEP 3</div><h3>Ink &amp; stack</h3><p>Black marker on every cut edge, then layer and spacer over the uncut back, with the pop-outs raised on top.</p></li>
+<li><div class="n">STEP 4</div><h3>Seal</h3><p>Into a 130pt one touch so every layer stays put.</p></li>
 </ol>
 </div>
 </section>
@@ -384,7 +405,7 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 </main>
 <footer>
 <div class="wrap">
-<img class="foot-logo logo-l" src="img/logo.webp" alt="1ofsome" width="720" height="381" loading="lazy"><img class="foot-logo logo-d" src="img/logo.webp" alt="" width="720" height="381" loading="lazy">
+<img class="foot-logo logo-l" src="img/logo-light.webp" alt="1ofsome" width="480" height="254" loading="lazy"><img class="foot-logo logo-d" src="img/logo-dark.webp" alt="1ofsome" width="480" height="254" loading="lazy">
 <p><span data-shop-name-plain>1ofsome</span> makes hand-cut custom art from officially licensed trading cards. Each piece is an altered card and is sold as art, not as an original graded card.</p>
 <p>Not affiliated with or endorsed by the NFL, the NFLPA, Topps or any team. Player names and card designs belong to their owners.</p>
 </div>
